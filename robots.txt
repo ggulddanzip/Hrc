@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hihello666345-stack.github.io/hrc/sitemap.xml

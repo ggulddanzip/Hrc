@@ -1,0 +1,2087 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>HRC 산업용 무선리모컨 | 크레인·호이스트 무선 제어 시스템</title>
+  <meta name="description" content="HRC 산업용 무선리모컨 공식 안내. HRC-1S(일반 6점식), HRC-2S-2P(상하크립), HRC-2S(올크립), HRC-1S-MA(일반 연단동), HRC-2S-MA(올크립 연단동), HRC-1S-T2(일반 2점식) 제품 사양, 실측 외형도, 결선도 및 견적 문의. 1년 무상보증, KC·IP65 인증. 서울 구로구 부광로 96-5 구로에이스캠프 620호 | TEL 02-2635-6138 | FAX 02-2676-8246" />
+  <meta name="keywords" content="HRC, HRC 무선리모컨, 산업용 무선리모컨, 크레인 리모컨, 호이스트 리모컨, 일반 6점식, 상하크립, 올크립, 연단동, 2점식, 결선도, 구로에이스캠프" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="HRC 산업용 무선리모컨 | 크레인·호이스트 무선 제어 시스템" />
+  <meta property="og:description" content="HRC 산업용 무선리모컨 전 라인업(1S 일반6점식, 2S-2P 상하크립, 2S 올크립, 1S-MA 일반연단동, 2S-MA 올크립연단동, 1S-T2 일반2점식). 1년 무상보증 및 결선도·외형도 완비. TEL 02-2635-6138" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:url" content="https://hihello666345-stack.github.io/hrc/" />
+  <meta property="og:site_name" content="HRC 산업용 무선리모컨" />
+  <meta property="og:image" content="https://hihello666345-stack.github.io/hrc/images/hrc_red_card.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://hihello666345-stack.github.io/hrc/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "HRC 산업용 무선리모컨",
+    "telephone": "+82-2-2635-6138",
+    "faxNumber": "+82-2-2676-8246",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "부광로 96-5, 구로에이스캠프 620호",
+      "addressLocality": "구로구",
+      "addressRegion": "서울특별시",
+      "addressCountry": "KR"
+    }
+  }
+  </script>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --navy-dark: #070d18;
+      --navy: #0f172a;
+      --navy-card: #1e293b;
+      --text: #0f172a;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #f59e0b;
+      --accent-dark: #d97706;
+      --accent-soft: rgba(245, 158, 11, 0.12);
+      --orange: #ea580c;
+      --danger: #ef4444;
+      --ok: #10b981;
+      --blue: #2563eb;
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
+      --shadow-lg: 0 20px 35px -10px rgba(15, 23, 42, 0.12);
+      --radius: 16px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #070d18;
+        --surface: #0f172a;
+        --surface-alt: #1e293b;
+        --navy-dark: #030712;
+        --navy: #090e1a;
+        --navy-card: #131d31;
+        --text: #f8fafc;
+        --text-muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #fbbf24;
+        --accent-dark: #f59e0b;
+        --accent-soft: rgba(251, 191, 36, 0.14);
+        --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+        --shadow-md: 0 12px 28px rgba(0, 0, 0, 0.45);
+        --shadow-lg: 0 24px 45px rgba(0, 0, 0, 0.6);
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: calc(32px + env(safe-area-inset-bottom));
+      overflow-x: hidden;
+    }
+
+    .mono {
+      font-family: "JetBrains Mono", ui-monospace, Menlo, monospace;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1160px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Quick Bar */
+    .top-bar {
+      background: var(--navy-dark);
+      color: #94a3b8;
+      font-size: 13px;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .top-bar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .top-bar-items {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .top-bar-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .top-bar a {
+      color: #e2e8f0;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    .top-bar a:hover {
+      color: var(--accent);
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(15, 23, 42, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      color: #fff;
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #fff;
+    }
+
+    .brand-logo-img {
+      height: 38px;
+      width: auto;
+      display: block;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-family: "Do Hyeon", "Pretendard", sans-serif;
+      font-size: 19px;
+      line-height: 1.15;
+      letter-spacing: 0.3px;
+      color: #ffffff;
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      color: #94a3b8;
+      letter-spacing: 0.5px;
+      font-weight: 600;
+    }
+
+    .desktop-nav {
+      display: none;
+      align-items: center;
+      gap: 20px;
+    }
+
+    @media (min-width: 960px) {
+      .desktop-nav {
+        display: flex;
+      }
+    }
+
+    .desktop-nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+      transition: color 0.15s;
+      white-space: nowrap;
+    }
+
+    .desktop-nav a:hover {
+      color: var(--accent);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-phone {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+      padding: 8px 12px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      transition: all 0.2s;
+      white-space: nowrap;
+    }
+    .btn-phone:hover {
+      background: var(--accent);
+      color: #000;
+      border-color: var(--accent);
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      color: #000;
+      padding: 8px 14px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+      box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+      transition: transform 0.15s;
+      white-space: nowrap;
+    }
+
+    @media (max-width: 480px) {
+      .brand-sub { display: none; }
+      .btn-phone { padding: 7px 10px; font-size: 12px; }
+      .nav-cta { padding: 7px 11px; font-size: 12px; }
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      color: #000;
+      box-shadow: 0 6px 18px rgba(245, 158, 11, 0.35);
+    }
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(245, 158, 11, 0.45);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+    .btn-secondary:hover {
+      background: var(--surface-alt);
+      border-color: #cbd5e1;
+    }
+
+    .btn-sm {
+      padding: 8px 14px;
+      font-size: 12px;
+      border-radius: 8px;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+      color: #fff;
+      padding: 48px 0 64px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 75% 30%, rgba(245, 158, 11, 0.12) 0%, transparent 60%);
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    @media (min-width: 900px) {
+      .hero-grid {
+        grid-template-columns: 1.15fr 0.85fr;
+      }
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(245, 158, 11, 0.15);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      color: #fbbf24;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+      letter-spacing: 0.5px;
+    }
+
+    .hero h1 {
+      font-family: "Do Hyeon", "Pretendard", sans-serif;
+      font-size: clamp(28px, 4.5vw, 44px);
+      line-height: 1.25;
+      margin-bottom: 16px;
+      font-weight: 400;
+    }
+
+    .hero h1 span {
+      background: linear-gradient(135deg, #fbbf24, #f97316);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero p {
+      font-size: 16px;
+      color: #cbd5e1;
+      max-width: 580px;
+      margin-bottom: 28px;
+      line-height: 1.7;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 36px;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    @media (min-width: 520px) {
+      .hero-stats {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .stat-box {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 14px 12px;
+      backdrop-filter: blur(8px);
+    }
+
+    .stat-val {
+      font-family: "JetBrains Mono", sans-serif;
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1.1;
+      margin-bottom: 4px;
+    }
+
+    .stat-label {
+      font-size: 12px;
+      color: #94a3b8;
+    }
+
+    /* Hero Visual Showcase */
+    .hero-visual-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+    }
+
+    .hero-showcase {
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 14px;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.03);
+      border-radius: 24px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .hero-showcase-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      transition: transform 0.25s;
+    }
+    .hero-showcase-item:hover {
+      transform: translateY(-6px);
+    }
+
+    .hero-showcase-img {
+      height: 220px;
+      object-fit: contain;
+      filter: drop-shadow(0 15px 25px rgba(0, 0, 0, 0.5));
+      border-radius: 12px;
+    }
+
+    .hero-showcase-label {
+      margin-top: 10px;
+      font-size: 11px;
+      font-weight: 700;
+      color: #e2e8f0;
+      background: rgba(0, 0, 0, 0.45);
+      padding: 4px 10px;
+      border-radius: 6px;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      white-space: nowrap;
+    }
+
+    /* Section Headers */
+    .section-head {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+
+    .sec-kicker {
+      font-size: 12px;
+      font-weight: 800;
+      color: var(--orange);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .section-head h2 {
+      font-family: "Do Hyeon", "Pretendard", sans-serif;
+      font-size: clamp(24px, 3.5vw, 34px);
+      line-height: 1.25;
+      margin-bottom: 10px;
+      font-weight: 400;
+    }
+
+    .section-head p {
+      color: var(--text-muted);
+      font-size: 15px;
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    /* Category Filter Tabs */
+    .category-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 32px;
+    }
+
+    .cat-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 9px 18px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .cat-btn:hover {
+      border-color: var(--accent-dark);
+      color: var(--text);
+    }
+
+    .cat-btn.active {
+      background: var(--navy-card);
+      color: #fff;
+      border-color: var(--navy-card);
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.2);
+    }
+
+    /* Product Grid */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 24px;
+      margin-bottom: 56px;
+    }
+
+    .product-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-lg);
+      border-color: #cbd5e1;
+    }
+
+    .product-img-wrap {
+      background: #ffffff;
+      padding: 24px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      height: 250px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .product-img-wrap img {
+      max-height: 210px;
+      max-width: 90%;
+      object-fit: contain;
+      transition: transform 0.3s;
+    }
+
+    .product-card:hover .product-img-wrap img {
+      transform: scale(1.04);
+    }
+
+    .product-tag {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: var(--navy-dark);
+      color: #fbbf24;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      letter-spacing: 0.3px;
+    }
+
+    .product-speed-badge {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      background: rgba(234, 88, 12, 0.12);
+      color: var(--orange);
+      border: 1px solid rgba(234, 88, 12, 0.3);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    .product-body {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .product-code {
+      font-family: "JetBrains Mono", sans-serif;
+      font-size: 13.5px;
+      font-weight: 800;
+      color: var(--orange);
+      letter-spacing: 0.3px;
+      margin-bottom: 4px;
+    }
+
+    .product-name {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .product-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      line-height: 1.55;
+      flex: 1;
+    }
+
+    .product-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+
+    .chip {
+      background: var(--surface-alt);
+      color: var(--text-muted);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 8px;
+      border-radius: 6px;
+    }
+
+    .product-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    /* Dimensions Section */
+    .dim-section {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 72px 0;
+    }
+
+    .dim-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    @media (min-width: 860px) {
+      .dim-grid {
+        grid-template-columns: 1.2fr 0.8fr;
+      }
+    }
+
+    .dim-img-box {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .dim-img-box img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    .dim-card-list {
+      display: grid;
+      gap: 16px;
+    }
+
+    .dim-spec-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .dim-spec-card h4 {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .dim-spec-table {
+      width: 100%;
+      font-size: 13px;
+      border-collapse: collapse;
+    }
+    .dim-spec-table td {
+      padding: 6px 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .dim-spec-table td:first-child {
+      color: var(--text-muted);
+      width: 38%;
+      font-weight: 600;
+    }
+    .dim-spec-table td:last-child {
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    /* Pinout Table Section */
+    .pinout-section {
+      padding: 72px 0;
+    }
+
+    .pinout-table-wrap {
+      overflow-x: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-sm);
+      margin-top: 24px;
+    }
+
+    .pinout-table {
+      width: 100%;
+      min-width: 600px;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      text-align: left;
+    }
+
+    .pinout-table th, .pinout-table td {
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .pinout-table th {
+      background: var(--navy-card);
+      color: #fff;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+    }
+
+    .pinout-table tr:nth-child(even) {
+      background: var(--surface-alt);
+    }
+
+    /* Troubleshooting & Guide Section */
+    .guide-section {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 72px 0;
+    }
+
+    .guide-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+    }
+
+    .guide-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .guide-card h3 {
+      font-size: 18px;
+      font-weight: 800;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .guide-steps {
+      display: grid;
+      gap: 12px;
+      font-size: 13.5px;
+      line-height: 1.6;
+    }
+
+    .step-item {
+      display: flex;
+      gap: 10px;
+    }
+
+    .step-num {
+      background: var(--orange);
+      color: #fff;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 800;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* Core Features / Tech */
+    .tech-section {
+      padding: 72px 0;
+    }
+
+    .tech-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 24px;
+    }
+
+    .tech-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.2s;
+    }
+    .tech-card:hover {
+      transform: translateY(-3px);
+    }
+
+    .tech-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      color: var(--orange);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      margin-bottom: 16px;
+    }
+
+    .tech-card h3 {
+      font-size: 18px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .tech-card p {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* Inquiry & Contact Section */
+    .inquiry-section {
+      padding: 72px 0;
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+    }
+
+    .inquiry-wrap {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 32px 24px;
+      box-shadow: var(--shadow-md);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+    }
+
+    @media (min-width: 880px) {
+      .inquiry-wrap {
+        grid-template-columns: 1fr 1.25fr;
+        padding: 44px;
+      }
+    }
+
+    .inquiry-info h3 {
+      font-family: "Do Hyeon", "Pretendard", sans-serif;
+      font-size: 28px;
+      margin-bottom: 12px;
+      font-weight: 400;
+    }
+
+    .inquiry-info p {
+      font-size: 15px;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+      line-height: 1.65;
+    }
+
+    .contact-card-box {
+      background: var(--surface);
+      border-radius: 12px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 24px;
+      border: 1px solid var(--border);
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .contact-item-icon {
+      font-size: 20px;
+      line-height: 1.2;
+    }
+
+    .contact-item-content {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .contact-label {
+      font-size: 12px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .contact-val {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--text);
+    }
+
+    .contact-val a {
+      color: inherit;
+      text-decoration: none;
+    }
+    .contact-val a:hover {
+      color: var(--orange);
+    }
+
+    .check-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      font-size: 14px;
+    }
+
+    .check-list li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--text);
+    }
+    .check-list li::before {
+      content: "✓";
+      color: var(--ok);
+      font-weight: 900;
+    }
+
+    /* Form */
+    form.quote-form {
+      display: grid;
+      gap: 14px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 540px) {
+      .form-row {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 14px;
+      transition: border-color 0.2s;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--orange);
+    }
+
+    textarea {
+      min-height: 90px;
+      resize: vertical;
+    }
+
+    .form-feedback {
+      display: none;
+      padding: 14px 16px;
+      border-radius: 10px;
+      background: rgba(16, 185, 129, 0.12);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: var(--ok);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .form-feedback.show {
+      display: block;
+    }
+
+    .prompt-link {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent-dark);
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--navy-dark);
+      color: #94a3b8;
+      padding: 44px 0 calc(36px + env(safe-area-inset-bottom));
+      font-size: 14px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid {
+        grid-template-columns: 2fr 1fr;
+        align-items: center;
+      }
+    }
+
+    .footer-brand {
+      color: #fff;
+      font-family: "Do Hyeon", "Pretendard", sans-serif;
+      font-size: 20px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer-meta {
+      display: grid;
+      gap: 5px;
+      color: #cbd5e1;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .footer-right {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    /* Modals (Spec & Wire Diagram) */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(7, 13, 24, 0.78);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      width: 100%;
+      max-width: 620px;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 26px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+    }
+
+    .modal-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .modal-close {
+      background: var(--surface-alt);
+      border: none;
+      color: var(--text);
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      font-size: 20px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal-tabs {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 8px;
+    }
+
+    .modal-tab-btn {
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 700;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--text-muted);
+    }
+
+    .modal-tab-btn.active {
+      background: var(--navy-card);
+      color: #fff;
+    }
+
+    .tab-content {
+      display: none;
+    }
+    .tab-content.active {
+      display: block;
+    }
+
+    .diagram-viewer {
+      background: #ffffff;
+      border-radius: 12px;
+      padding: 16px;
+      border: 1px solid var(--border);
+      text-align: center;
+      margin-bottom: 16px;
+    }
+
+    .diagram-img {
+      max-width: 100%;
+      height: auto;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+    }
+
+    .diagram-actions {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      margin-top: 12px;
+      flex-wrap: wrap;
+    }
+
+    .spec-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      margin-bottom: 20px;
+    }
+
+    .spec-table th, .spec-table td {
+      padding: 10px 8px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+
+    .spec-table th {
+      width: 34%;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <!-- Top Quick Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-items">
+        <div class="top-bar-item">
+          <span>📍</span>
+          <span>서울 구로구 부광로 96-5, 구로에이스캠프 620호</span>
+        </div>
+        <div class="top-bar-item">
+          <span>📞</span>
+          <a href="tel:02-2635-6138"><strong>TEL 02-2635-6138</strong></a>
+        </div>
+        <div class="top-bar-item">
+          <span>📠</span>
+          <span>FAX 02-2676-8246</span>
+        </div>
+      </div>
+      <div>
+        <span>1년 무상보증 · KC 인증 · IP 65 방진방수 · 전국 출고</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <img src="images/hrc_split_logo_orange.png" alt="HRC 로고" class="brand-logo-img" />
+        <div class="brand-text">
+          <span class="brand-sub">INDUSTRIAL RADIO CONTROL</span>
+        </div>
+      </a>
+      <nav class="desktop-nav">
+        <a href="#products">HRC 6개 모델</a>
+        <a href="#dimensions">외형치수 (1S)</a>
+        <a href="#diagrams-section">도면·결선도</a>
+        <a href="#guide">자가점검·주의사항</a>
+        <a href="#warranty">품질보증·인증</a>
+        <a href="#inquiry">견적·A/S 문의</a>
+        <a href="#location">오시는 길</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="tel:02-2635-6138" class="btn-phone">
+          <span>📞</span>
+          <span>02-2635-6138</span>
+        </a>
+        <a href="#inquiry" class="nav-cta">견적 문의</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge">
+            <img src="images/hrc_split_logo_white.png" alt="HRC" style="height:20px; vertical-align:middle;" />
+            <span>INDUSTRIAL CRANE RADIO CONTROL</span>
+          </div>
+          <h1>현장의 안전과 정밀 제어,<br><span>HRC 무선리모컨</span>이 책임집니다</h1>
+          <p>
+            1S 일반 6점식부터 정밀 상하크립, 올크립 2단속, 복합 연단동 12점식, 초경량 2점식까지.<br>
+            대기전력 소모 제로 신기술과 이중 안전 릴레이로 크레인·호이스트 현장의 작업 효율을 극대화합니다. (1년 무상 품질보증)
+          </p>
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-primary">HRC 6개 모델 라인업 보기</a>
+            <a href="#inquiry" class="btn btn-secondary">맞춤 견적 및 납기 문의</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-box">
+              <div class="stat-val">1년</div>
+              <div class="stat-label">무상 품질보증</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val">KC·IP65</div>
+              <div class="stat-label">국가인증·방진방수</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val">2중 EMS</div>
+              <div class="stat-label">비상정지 안전 릴레이</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-val">대기 0W</div>
+              <div class="stat-label">배터리 초장수명 기술</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual-wrap">
+          <div class="hero-showcase">
+            <div class="hero-showcase-item">
+              <img src="images/hrc_t2_card.jpg" alt="HRC-1S-T2 일반 2점식" class="hero-showcase-img" style="height:170px;" />
+              <div class="hero-showcase-label">HRC-1S-T2 일반 2점식</div>
+            </div>
+            <div class="hero-showcase-item">
+              <img src="images/hrc_red_card.jpg" alt="HRC 6점식 송신기" class="hero-showcase-img" style="height:210px;" />
+              <div class="hero-showcase-label">1S 일반6점식 · 2S-2P 상하크립 · 2S 올크립</div>
+            </div>
+            <div class="hero-showcase-item">
+              <img src="images/hrc_yellow_card.jpg" alt="HRC 연단동 12점식 송신기" class="hero-showcase-img" style="height:230px;" />
+              <div class="hero-showcase-label">1S-MA 일반연단동 · 2S-MA 올크립연단동</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Lineup Section -->
+    <section id="products" style="padding: 72px 0 36px;">
+      <div class="container">
+        <div class="section-head">
+          <div class="sec-kicker">HRC Lineup & Specifications</div>
+          <h2>HRC 산업용 무선리모컨 전 모델 라인업</h2>
+          <p>현장의 작업 특성과 속도 제어 방식에 맞춰 최적의 모델을 선택하세요. 각 모델별 실제 결선도와 사양을 바로 확인하실 수 있습니다.</p>
+        </div>
+
+        <div class="category-tabs">
+          <button class="cat-btn active" data-filter="all">전체 모델 (6)</button>
+          <button class="cat-btn" data-filter="standard">일반 6점식 / 2점식</button>
+          <button class="cat-btn" data-filter="creep">크립 2단속 (상하/올크립)</button>
+          <button class="cat-btn" data-filter="ma">연단동 (복합 제어)</button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- Dynamic cards injected via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Dimensions Section (1S Series Specific) -->
+    <section id="dimensions" class="dim-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="sec-kicker">Dimensions & Form Factor</div>
+          <h2>HRC-1S 외형 치수 및 기구 규격 안내</h2>
+          <p>현장 기구 설계, 거치 브라켓 제작 및 제어반 배치를 위한 송·수신기 실측 치수입니다. (※ 본 치수는 1S 표준 외형 모델인 1S, 2S-2P, 2S에 적용됩니다.)</p>
+        </div>
+
+        <div class="dim-grid">
+          <div class="dim-img-box">
+            <img src="images/hrc_dimensions.jpg" alt="HRC 1S 송신기 및 수신기 외형도 도면" />
+            <div style="font-size:12px; color:var(--text-muted); margin-top:8px;">HRC 송신기(TX) 및 수신기(RX) 실측 외형도</div>
+          </div>
+
+          <div class="dim-card-list">
+            <div class="dim-spec-card">
+              <h4><span>🎛️</span> 송신기 (1S-TX) 외형 규격</h4>
+              <table class="dim-spec-table">
+                <tr><td>외형 치수</td><td>62mm(가로) × 201mm(세로) × 52mm(두께)</td></tr>
+                <tr><td>제품 중량</td><td>258g (인체공학적 경량 그립)</td></tr>
+                <tr><td>동작 전원</td><td>AA 1.5V 알카라인 건전지 2EA</td></tr>
+                <tr><td>방진·방수</td><td>IP 65 완전 방진 및 방수</td></tr>
+                <tr><td>해당 모델</td><td><strong>HRC-1S, HRC-2S-2P, HRC-2S</strong></td></tr>
+              </table>
+            </div>
+
+            <div class="dim-spec-card">
+              <h4><span>⚡</span> 수신기 (1S-RX) 외형 규격</h4>
+              <table class="dim-spec-table">
+                <tr><td>외형 치수</td><td>86mm(가로) × 218mm(세로) × 115mm(깊이)</td></tr>
+                <tr><td>본체 중량</td><td>915g (외부 내충격 하우징)</td></tr>
+                <tr><td>입력 전원</td><td>AC 110V / 220V / 380V (50~60Hz) 프리볼트</td></tr>
+                <tr><td>방진·방수</td><td>IP 65 (조작반 상부 옥외 설치 최적화)</td></tr>
+                <tr><td>설치 위치</td><td>전기 조작반 상부 외부 고정 설치</td></tr>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pinout & Wiring Comparison Section -->
+    <section id="diagrams-section" class="pinout-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="sec-kicker">Wiring Diagram & Pinout</div>
+          <h2>HRC 결선 핀아웃 대조표 (일반 vs 크립)</h2>
+          <p>현장 기사님을 위해 팜플렛 공인 결선 번호와 릴레이 기능을 한눈에 비교 정리했습니다. 개별 상세 도면은 상단 제품 카드의 [결선도 보기]에서 다운로드 가능합니다.</p>
+        </div>
+
+        <div class="pinout-table-wrap">
+          <table class="pinout-table">
+            <thead>
+              <tr>
+                <th>기능 명칭 (Function)</th>
+                <th>NORMAL (일반 6점식 결선)</th>
+                <th>CREEP (크립 2단속 결선)</th>
+                <th>비고 및 현장 결선 팁</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>C, P (수신기 주전원)</strong></td>
+                <td><strong>C: 1, 3번 / P: 2번</strong></td>
+                <td><strong>C: 1, 3번 / P: 2번</strong></td>
+                <td>정격전압(AC 110/220/380V) 확인 후 결선</td>
+              </tr>
+              <tr>
+                <td><strong>C1, R/00 (START / 기동)</strong></td>
+                <td>C1: 4번 / R/00: <strong>19번</strong></td>
+                <td>C1: 4번 / R/00: <strong>23번</strong></td>
+                <td>START 누름 시 주 안전 릴레이 닫힘</td>
+              </tr>
+              <tr>
+                <td><strong>UP (권상 상)</strong></td>
+                <td>UP 1S: <strong>7번</strong> (단속)</td>
+                <td>UP 1S: <strong>7번</strong> (저속) / UP 2S: <strong>18번</strong> (고속)</td>
+                <td>크립형은 2단계 깊게 누를 시 18번 출력</td>
+              </tr>
+              <tr>
+                <td><strong>DOWN (권하 하)</strong></td>
+                <td>DOWN 1S: <strong>8번</strong> (단속)</td>
+                <td>DOWN 1S: <strong>8번</strong> (저속) / DOWN 2S: <strong>17번</strong> (고속)</td>
+                <td>정밀 금형 및 화물 안착 시 저속 제어</td>
+              </tr>
+              <tr>
+                <td><strong>EAST (동 / 횡행)</strong></td>
+                <td>E01 (EAST 1S): <strong>9번</strong></td>
+                <td>EAST 1S: <strong>9번</strong> (저속) / EAST 2S: <strong>19번</strong> (고속)</td>
+                <td>올크립(2S) 모델 적용 시 2단 출력</td>
+              </tr>
+              <tr>
+                <td><strong>WEST (서 / 횡행)</strong></td>
+                <td>W01 (WEST 1S): <strong>10번</strong></td>
+                <td>WEST 1S: <strong>10번</strong> (저속) / WEST 2S: <strong>20번</strong> (고속)</td>
+                <td>올크립(2S) 모델 적용 시 2단 출력</td>
+              </tr>
+              <tr>
+                <td><strong>SOUTH (남 / 주행)</strong></td>
+                <td>S01 (SOUTH 1S): <strong>11번</strong></td>
+                <td>SOUTH 1S: <strong>11번</strong> (저속) / SOUTH 2S: <strong>21번</strong> (고속)</td>
+                <td>올크립(2S) 모델 적용 시 2단 출력</td>
+              </tr>
+              <tr>
+                <td><strong>NORTH (북 / 주행)</strong></td>
+                <td>N01 (NORTH 1S): <strong>12번</strong></td>
+                <td>NORTH 1S: <strong>12번</strong> (저속) / NORTH 2S: <strong>22번</strong> (고속)</td>
+                <td>올크립(2S) 모델 적용 시 2단 출력</td>
+              </tr>
+              <tr>
+                <td><strong>펜던트 스위치 결선</strong></td>
+                <td colspan="2">PB-C: <strong>13번</strong> / PB-C1: <strong>14번</strong> / PB-C2: <strong>15번</strong> / PB-C3: <strong>16번</strong></td>
+                <td>기존 유선 펜던트 보조 단자 연동 지원</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Troubleshooting & Cautions Section -->
+    <section id="guide" class="guide-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="sec-kicker">Operation & Safety Manual</div>
+          <h2>송·수신기 자가 점검 및 설치 안전 수칙</h2>
+          <p>HRC 산업용 무선리모컨을 항상 안전하고 최적의 상태로 사용하기 위한 공인 매뉴얼입니다.</p>
+        </div>
+
+        <div class="guide-grid">
+          <!-- Guide 1: Self Check -->
+          <div class="guide-card">
+            <h3><span>🔍</span> 송·수신기 정상 작동 점검 순서</h3>
+            <div class="guide-steps">
+              <div class="step-item">
+                <span class="step-num">1</span>
+                <div>적색 비상정지 버튼을 시계 방향으로 돌려 위로 튀어나온 상태로 둡니다.</div>
+              </div>
+              <div class="step-item">
+                <span class="step-num">2</span>
+                <div>녹색 KEY 스위치를 시계방향으로 돌려 <strong>ON</strong> 글씨가 보이게 합니다.</div>
+              </div>
+              <div class="step-item">
+                <span class="step-num">3</span>
+                <div>수신기 전원 공급 후 송신기 <strong>START</strong> 버튼을 누르면 수신기 뚜껑의 적색램프가 점등됩니다. (송·수신 정상 연결)</div>
+              </div>
+              <div class="step-item">
+                <span class="step-num">4</span>
+                <div>송신기 비상정지 버튼을 누르면 수신기 적색램프가 즉시 소등되며 안전 차단됩니다.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Guide 2: Battery Management -->
+          <div class="guide-card">
+            <h3><span>🔋</span> 배터리 확인 및 대기전력 제로 기술</h3>
+            <div class="guide-steps">
+              <div class="step-item">
+                <span class="step-num">✓</span>
+                <div><strong>대기전력 소모 제로 신기술:</strong> HRC 리모컨은 대기 중 전력 소모가 전혀 없어 송신기 배터리 수명이 획기적으로 오래 지속됩니다.</div>
+              </div>
+              <div class="step-item">
+                <span class="step-num">✓</span>
+                <div><strong>배터리 잔량 확인:</strong> START 버튼을 누르고 있을 때 녹색 램프가 0.5초 간격으로 점멸하면 정상입니다.</div>
+              </div>
+              <div class="step-item">
+                <span class="step-num">✓</span>
+                <div><strong>교체 시기:</strong> 적색 램프가 점멸되면 즉시 새 알카라인 건전지 2개로 교체하십시오. (낱개 교체 및 혼용 금지)</div>
+              </div>
+              <div class="step-item">
+                <span class="step-num">✓</span>
+                <div><strong>보관 주의:</strong> 미사용 시 비상정지 버튼을 누르고 스위치 OFF 상태로 보관하십시오.</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Guide 3: Installation Rules -->
+          <div class="guide-card">
+            <h3><span>⚠️</span> 수신기 및 송신기 현장 설치 주의사항</h3>
+            <div class="guide-steps">
+              <div class="step-item">
+                <span class="step-num">1</span>
+                <div><strong>주전원 차단 필수:</strong> 감전 및 스파크 방지를 위해 반드시 설비의 주전원을 내린 후 결선하십시오.</div>
+              </div>
+              <div class="step-item">
+                <span class="step-num">2</span>
+                <div><strong>상부 외부 설치:</strong> 수신기는 전기 조작반 내부가 아닌, 안테나가 오픈된 <strong>조작반 상부 외부</strong>에 단단히 고정하십시오.</div>
+              </div>
+              <div class="step-item">
+                <span class="step-num">3</span>
+                <div><strong>주파수 혼선 방지:</strong> 같은 공장에서 2대 이상 사용 시 반드시 서로 다른 주파수(채널)를 세팅해야 합니다.</div>
+              </div>
+              <div class="step-item">
+                <span class="step-num">4</span>
+                <div><strong>침수 시 조치:</strong> 충격·침수 시 즉시 배터리를 탈착하고 A/S 센터(02-2635-6138)로 접수해 주십시오.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Warranty & Certifications Section -->
+    <section id="warranty" class="tech-section">
+      <div class="container">
+        <div class="section-head">
+          <div class="sec-kicker">Warranty & Certifications</div>
+          <h2>HRC 1년 무상 품질보증 및 인증 현황</h2>
+          <p>철저한 국가 공인 인증과 신속한 사후 관리로 믿고 쓰는 산업용 무선리모컨입니다.</p>
+        </div>
+
+        <div class="tech-grid">
+          <div class="tech-card">
+            <div class="tech-icon">📜</div>
+            <h3>제품 구매 후 1년 무상 보증</h3>
+            <p>제품 구매 후 1년 이내 정상적인 사용 상태에서 발생한 기능·성능상 하자에 대해 무상 수리 및 보상 서비스를 신속하게 제공합니다.</p>
+          </div>
+          <div class="tech-card">
+            <div class="tech-icon">♻️</div>
+            <h3>불량 부품 전량 회수 원칙</h3>
+            <p>수리 교체 후 발생한 불량 부품은 불법 재사용 방지 및 현장 작업자의 안전을 위해 전량 회수하는 철저한 품질 관리 원칙을 준수합니다.</p>
+          </div>
+          <div class="tech-card">
+            <div class="tech-icon">🛡️</div>
+            <h3>국가 공인 KC 인증 획득</h3>
+            <p>국립전파연구원의 방송통신기자재 적합성평가(KC 인증)를 통과하여 산업 현장에서 오작동 없는 안전한 RF 통신을 보장합니다.</p>
+          </div>
+          <div class="tech-card">
+            <div class="tech-icon">💧</div>
+            <h3>IP 65 강력 방진·방수</h3>
+            <p>분진(Dust)의 완전 차단 및 전 방향 노즐 수압(Water Jet)에 대한 완벽한 방수 등급을 갖추어 옥외 비바람에도 안전합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Inquiry & Contact Section -->
+    <section id="inquiry" class="inquiry-section">
+      <div class="container">
+        <div class="inquiry-wrap">
+          <div class="inquiry-info">
+            <div class="sec-kicker">Direct Contact</div>
+            <h3>HRC 빠른 견적 · 사양 상담</h3>
+            <p>
+              현장에서 사용 중인 장비 종류와 필요 기능(일반 1단, 상하크립, 올크립, 연단동)을 알려주시면 현장에 딱 맞는 HRC 모델과 납기를 즉시 안내해 드립니다.
+            </p>
+
+            <div class="contact-card-box">
+              <div class="contact-item">
+                <div class="contact-item-icon">
+                  <img src="images/hrc_split_logo_orange.png" alt="HRC" style="height:24px; vertical-align:middle;" />
+                </div>
+                <div class="contact-item-content">
+                  <span class="contact-label">브랜드</span>
+                  <span class="contact-val">HRC 산업용 무선리모컨</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item-icon">📞</div>
+                <div class="contact-item-content">
+                  <span class="contact-label">고객센터 / 견적 직통전화</span>
+                  <span class="contact-val"><a href="tel:02-2635-6138">02-2635-6138</a></span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item-icon">📠</div>
+                <div class="contact-item-content">
+                  <span class="contact-label">팩스 접수 (도면 및 발주서 송부)</span>
+                  <span class="contact-val">02-2676-8246</span>
+                </div>
+              </div>
+              <div class="contact-item">
+                <div class="contact-item-icon">📍</div>
+                <div class="contact-item-content">
+                  <span class="contact-label">기술 지원 및 A/S 센터</span>
+                  <span class="contact-val">서울 구로구 부광로 96-5, 구로에이스캠프 620호</span>
+                </div>
+              </div>
+            </div>
+
+            <ul class="check-list">
+              <li>1년 무상 품질보증 및 A/S 센터 접수</li>
+              <li>기존 유선 펜던트 스위치 무선 개조 상담 환영</li>
+              <li>송신기 분실 또는 파손 시 동일 ID 퀵 복제 출고 지원</li>
+              <li>전국 크레인 제작사 및 설비 보전팀 대량 납품 단가 협의</li>
+              <li>설치 결선 및 배선도 관련 유선 엔지니어 1:1 직통 지원</li>
+            </ul>
+          </div>
+
+          <form class="quote-form" id="quoteForm">
+            <div class="form-row">
+              <div>
+                <label for="company">업체명 / 담당자 성함</label>
+                <input id="company" type="text" placeholder="예: 한나중공업 김한나" required />
+              </div>
+              <div>
+                <label for="phone">연락처</label>
+                <input id="phone" type="tel" placeholder="예: 010-0000-0000" required />
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label for="equipment">적용 대상 장비</label>
+                <select id="equipment">
+                  <option value="천장크레인 / 호이스트">천장크레인 / 호이스트</option>
+                  <option value="더블 호이스트 / 복합 크레인">더블 호이스트 / 복합 크레인</option>
+                  <option value="갠트리 / 지브 크레인">갠트리 / 지브 크레인</option>
+                  <option value="소형 윈치 / 리프트">소형 윈치 / 리프트</option>
+                  <option value="특장차 / 산업 기계">특장차 / 산업 기계</option>
+                </select>
+              </div>
+              <div>
+                <label for="model">희망 모델 선택</label>
+                <select id="model">
+                  <option value="HRC-1S (일반 6점식)">HRC-1S (일반 6점식)</option>
+                  <option value="HRC-2S-2P (상하크립)">HRC-2S-2P (상하크립)</option>
+                  <option value="HRC-2S (올크립)">HRC-2S (올크립)</option>
+                  <option value="HRC-1S-MA (일반 연단동)">HRC-1S-MA (일반 연단동)</option>
+                  <option value="HRC-2S-MA (올크립 연단동)">HRC-2S-MA (올크립 연단동)</option>
+                  <option value="HRC-1S-T2 (일반 2점식)">HRC-1S-T2 (일반 2점식)</option>
+                  <option value="사양 추천 요청">현장 맞춤 모델 추천 요청</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label for="details">수신기 전원 및 추가 요청사항</label>
+              <textarea id="details" placeholder="예: 수신기 AC 220V 2세트 견적 부탁드립니다. 기존 크레인 유선 개조용입니다."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">견적 상담 신청하기</button>
+            <div class="form-feedback" id="formFeedback">
+              견적 문의가 정상 접수되었습니다! 아래 링크를 눌러 비서에게 문의 정리를 부탁하실 수 있습니다.
+              <br />
+              <a class="prompt-link" href="prompt:HRC 홈페이지에서 작성한 견적 문의 내용을 확인해 줘">비서에게 이 문의 내용 전달하기 →</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" style="padding: 0 0 72px; background:var(--surface);">
+      <div class="container">
+        <div style="background:var(--bg); border:1px solid var(--border); border-radius:16px; padding:28px; display:flex; flex-direction:column; gap:16px;">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+            <div>
+              <div class="sec-kicker">Location</div>
+              <h3 style="font-size:20px; font-weight:800;">HRC 고객지원센터 오시는 길</h3>
+              <p style="color:var(--text-muted); font-size:14px; margin-top:4px;">서울 구로구 부광로 96-5, 구로에이스캠프 620호</p>
+            </div>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <a href="https://map.naver.com/v5/search/%EA%B5%AC%EB%A1%9C%EC%97%90%EC%9D%B4%EC%8A%A4%EC%BA%A0%ED%94%84" target="_blank" class="btn btn-secondary btn-sm">네이버 지도에서 보기 ↗</a>
+              <a href="https://map.kakao.com/link/search/%EA%B5%AC%EB%A1%9C%EC%97%90%EC%9D%B4%EC%8A%A4%EC%BA%A0%ED%94%84" target="_blank" class="btn btn-secondary btn-sm">카카오맵에서 보기 ↗</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">
+          <img src="images/hrc_split_logo_orange.png" alt="HRC" style="height:32px;" />
+          <span>산업용 무선리모컨</span>
+        </div>
+        <div class="footer-meta">
+          <div><strong>기술 지원 및 A/S 센터:</strong> 서울 구로구 부광로 96-5, 구로에이스캠프 620호</div>
+          <div><strong>대표 상담 전화:</strong> <a href="tel:02-2635-6138" style="color:#fbbf24; text-decoration:none;">02-2635-6138</a> | <strong>팩스:</strong> 02-2676-8246</div>
+          <div><strong>취급 품목:</strong> 산업용 크레인·호이스트 무선리모컨(HRC), 송·수신기 세트, 1년 무상보증, 결선도 지원 및 긴급 복제 A/S</div>
+        </div>
+      </div>
+      <div class="footer-right">
+        <div style="font-size:13px; color:#64748b;">
+          © 2026 HRC Industrial Radio Control. All rights reserved.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Unified Modal: Specs + Wire Diagram -->
+  <div class="modal-backdrop" id="unifiedModal" role="dialog" aria-modal="true">
+    <div class="modal">
+      <div class="modal-head">
+        <div>
+          <div class="product-code" id="modalCode"></div>
+          <h3 id="modalName" style="font-size:20px; font-weight:800; margin-top:2px;"></h3>
+        </div>
+        <button class="modal-close" id="modalClose" aria-label="닫기">×</button>
+      </div>
+
+      <div class="modal-tabs">
+        <button class="modal-tab-btn active" id="tabBtnSpec">제품 사양 (Spec)</button>
+        <button class="modal-tab-btn" id="tabBtnDiagram">⚡ 결선도 (Wire Diagram)</button>
+      </div>
+
+      <!-- Tab 1: Specs -->
+      <div class="tab-content active" id="tabSpec">
+        <div style="display:flex; justify-content:center; background:#ffffff; border-radius:12px; padding:16px; margin-bottom:16px;">
+          <img id="modalImg" src="" alt="제품 이미지" style="max-height:180px; object-fit:contain;" />
+        </div>
+        <p id="modalDesc" style="font-size:14px; color:var(--text-muted); margin-bottom:16px; line-height:1.6;"></p>
+        <table class="spec-table" id="modalTable"></table>
+      </div>
+
+      <!-- Tab 2: Diagram -->
+      <div class="tab-content" id="tabDiagram">
+        <div class="diagram-viewer">
+          <img id="modalDiagramImg" class="diagram-img" src="" alt="결선도 도면" />
+          <div class="diagram-actions">
+            <a id="modalDiagramDownload" href="" download class="btn btn-secondary btn-sm">💾 도면 파일 다운로드</a>
+            <a href="tel:02-2635-6138" class="btn btn-primary btn-sm">📞 결선 기술 지원 문의</a>
+          </div>
+        </div>
+        <div style="background:var(--surface-alt); border-radius:10px; padding:12px 14px; font-size:13px; color:var(--text-muted); line-height:1.5;">
+          💡 <strong>설치 주의사항:</strong> 비상정지 릴레이(EMERGENCY) 및 START/STOP 배선 번호를 결선도와 일치시켜 결선해 주십시오. 기술 문의: 02-2635-6138 (FAX 02-2676-8246)
+        </div>
+      </div>
+
+      <div style="margin-top:20px; display:flex; gap:10px;">
+        <button class="btn btn-secondary" style="flex:1;" id="modalCloseBtn">닫기</button>
+        <a href="#inquiry" class="btn btn-primary" style="flex:2;" id="modalQuoteBtn">이 모델 견적 상담하기</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const PRODUCTS = [
+      {
+        id: "1s",
+        category: "standard",
+        code: "HRC-1S (일반 6점식)",
+        name: "일반 6점식 무선리모컨",
+        speed: "전 축 1단 스피드",
+        tag: "크레인 표준형",
+        img: "images/hrc_red_card.jpg",
+        diagram: "diagrams/diagram_1s.jpg",
+        chips: ["일반 6점식", "전축 1단속", "비상정지(EMS)", "IP 65", "프리볼트", "1년 보증"],
+        summary: "천장크레인 및 호이스트에 가장 널리 사용되는 표준 6버튼(U, D, E, W, S, N) 1단속 무선 송수신기 세트입니다. 대기전력 소모 제로 신기술 적용.",
+        specs: {
+          "모델명": "HRC-1S (일반 6점식)",
+          "송신기 크기/중량": "62 × 201 × 52mm / 258g (1S 표준 규격)",
+          "수신기 크기/중량": "86 × 218 × 115mm / 915g (1S-RX)",
+          "버튼 구성": "6버튼 (U, D, E, W, S, N) 1단속 + START + STOP + EMS",
+          "속도 제어": "전 방향 1단 스피드 제어",
+          "안전 스위치": "대형 푸시-풀 비상정지 스위치 + 로터리 키 스위치",
+          "수신기 전원": "AC 110V ~ 380V 프리볼트 (DC 옵션 대응 가능)",
+          "방진·방수": "IP 65 산업용 완전 밀폐형 하우징",
+          "보증 기간": "제품 구매 후 1년 무상 품질보증",
+          "적용 장비": "일반 천장크레인, 전동 호이스트, 모노레일 크레인"
+        }
+      },
+      {
+        id: "2s-2p",
+        category: "creep",
+        code: "HRC-2S-2P (상하크립)",
+        name: "상하크립 무선리모컨",
+        speed: "상하(U/D) 2단 + 횡행/주행 1단",
+        tag: "정밀 양중형",
+        img: "images/hrc_red_card.jpg",
+        diagram: "diagrams/diagram_2s_2p.jpg",
+        chips: ["상하크립 2단", "횡행/주행 1단", "미세속도 제어", "IP 65", "1년 보증"],
+        summary: "권상/권하(U, D) 축에 2단 크립(Creep) 속도를 적용하여 무거운 중량물의 정밀한 위치 안착과 부드러운 기동을 지원하는 모델입니다.",
+        specs: {
+          "모델명": "HRC-2S-2P (상하크립)",
+          "송신기 크기/중량": "62 × 201 × 52mm / 258g (1S 표준 규격)",
+          "수신기 크기/중량": "86 × 218 × 115mm / 915g (1S-RX)",
+          "버튼 구성": "6버튼 (U/D 2단속, E/W/S/N 1단속) + START + STOP + EMS",
+          "속도 제어": "상·하 2단 스피드(크립) / 동서남북 1단 스피드",
+          "안전 스위치": "이중 안전 비상정지 릴레이 내장 + 로터리 전원 키",
+          "수신기 전원": "AC 110V ~ 380V 프리볼트",
+          "방진·방수": "IP 65 등급",
+          "보증 기간": "1년 무상 품질보증",
+          "적용 장비": "정밀 천장크레인, 금형 호이스트, 조립 라인 크레인"
+        }
+      },
+      {
+        id: "2s",
+        category: "creep",
+        code: "HRC-2S (올크립)",
+        name: "올크립 무선리모컨",
+        speed: "전 축 2단 스피드 (All Creep)",
+        tag: "전동작 2단속",
+        img: "images/hrc_red_card.jpg",
+        diagram: "diagrams/diagram_2s.jpg",
+        chips: ["올크립 2단", "전축 2단 스피드", "IP 65", "최고 생산성", "1년 보증"],
+        summary: "권상, 횡행, 주행(U, D, E, W, S, N) 6방향 모든 축에 2단 크립 속도를 적용하여 고속 이동과 미속 제어를 완벽히 병행하는 모델입니다.",
+        specs: {
+          "모델명": "HRC-2S (올크립)",
+          "송신기 크기/중량": "62 × 201 × 52mm / 258g (1S 표준 규격)",
+          "수신기 크기/중량": "86 × 218 × 115mm / 915g (1S-RX)",
+          "버튼 구성": "6버튼 전 축 2단속 스텝 버튼 + START + STOP + EMS",
+          "속도 제어": "6개 버튼 모두 1단/2단 2스텝 속도 제어",
+          "안전 스위치": "독립 EMS 비상정지 릴레이 + 로터리 안전 키",
+          "수신기 전원": "AC 110V ~ 380V / 440V 프리볼트",
+          "방진·방수": "IP 65 등급",
+          "보증 기간": "1년 무상 품질보증",
+          "적용 장비": "대형 천장크레인, 갠트리크레인, 제철/조선 공장 메인 크레인"
+        }
+      },
+      {
+        id: "1s-ma",
+        category: "ma",
+        code: "HRC-1S-MA (일반 연단동)",
+        name: "일반 연단동 무선리모컨",
+        speed: "연단동 절체 + 1단 스피드",
+        tag: "복합 크레인용",
+        img: "images/hrc_yellow_card.jpg",
+        diagram: "diagrams/diagram_1s_ma.jpg",
+        chips: ["연단동 절체", "12버튼", "A/B/A+B 제어", "보조등(LIGHT)", "IP 65", "1년 보증"],
+        summary: "1모터·2모터 개별 및 동시 연동(A, B, A+B) 제어가 가능한 12버튼 복합 제어 산업용 송수신기 세트입니다. (1단 스피드)",
+        specs: {
+          "모델명": "HRC-1S-MA (일반 연단동)",
+          "버튼 구성": "12버튼 (U, D, E, W, S, N, A, B, AB, LIGHT, START, STOP)",
+          "속도 제어": "1단 스피드 + A/B/A+B 모터 연단동 절체 제어",
+          "특수 기능": "A호이스트 단동, B호이스트 단동, A+B 동시 연동 권상",
+          "안전 스위치": "EMS 비상정지 + 안전 인터록 릴레이",
+          "수신기 전원": "AC 110V ~ 380V 프리볼트",
+          "방진·방수": "IP 65 등급",
+          "보증 기간": "1년 무상 품질보증",
+          "적용 장비": "더블 호이스트 크레인, 2트롤리 복합 설비, 긴 자재 양중 크레인"
+        }
+      },
+      {
+        id: "2s-ma",
+        category: "ma",
+        code: "HRC-2S-MA (올크립 연단동)",
+        name: "올크립 연단동 무선리모컨",
+        speed: "연단동 절체 + 전 축 2단 스피드",
+        tag: "플래그십 모델",
+        img: "images/hrc_yellow_card.jpg",
+        diagram: "diagrams/diagram_2s_ma.jpg",
+        chips: ["올크립 2단", "연단동 절체", "12버튼 최고급형", "IP 65", "1년 보증"],
+        summary: "A, B, A+B 연단동 절체 기능에 전 축 2단 크립 속도 제어를 결합한 HRC 브랜드의 최고급 플래그십 산업용 무선리모컨입니다.",
+        specs: {
+          "모델명": "HRC-2S-MA (올크립 연단동)",
+          "버튼 구성": "12버튼 (U~N 2단속, A/B/AB 연단동, LIGHT, START, STOP)",
+          "속도 제어": "전 방향 2단 크립 스피드 + A/B/A+B 연동·단동 선택",
+          "안전 스위치": "이중 안전 릴레이 + 로터리 키스위치 + 비상정지",
+          "수신기 전원": "AC 110V ~ 380V / 440V 대응",
+          "방진·방수": "IP 65 등급",
+          "보증 기간": "1년 무상 품질보증",
+          "적용 장비": "최고급 특수 크레인, 대형 복합 더블 크레인, 제철 설비"
+        }
+      },
+      {
+        id: "1s-t2",
+        category: "standard",
+        code: "HRC-1S-T2 (일반 2점식)",
+        name: "일반 2점식 무선리모컨",
+        speed: "상하 1단 스피드 (UP / DOWN)",
+        tag: "초경량 윈치·호이스트",
+        img: "images/hrc_t2_card.jpg",
+        diagram: "diagrams/diagram_1s_t2.jpg",
+        chips: ["일반 2점식", "초경량 콤팩트", "대형 비상정지", "START 버튼", "1년 보증"],
+        summary: "상·하(UP/DOWN) 2방향 제어에 특화된 초경량 핸디형 무선리모컨입니다. 소형 전동 호이스트, 윈치, 카리프트, 전동 도어 등에 최적입니다.",
+        specs: {
+          "모델명": "HRC-1S-T2 (일반 2점식)",
+          "버튼 구성": "2점식 (UP, DOWN) 1단속 + 대형 비상정지(EMS) + START",
+          "속도 제어": "상·하 1단 스피드 제어",
+          "안전 스위치": "상단 대형 푸시-턴 비상정지 버튼",
+          "수신기 전원": "AC 110V / 220V / 380V 및 DC 사양 대응",
+          "외형 특징": "한 손 그립에 최적화된 포켓 사이즈, 내충격 하우징",
+          "보증 기간": "1년 무상 품질보증",
+          "적용 장비": "소형 윈치, 체인블록 호이스트, 자동차 리프트, 화물용 승강기"
+        }
+      }
+    ];
+
+    const productGrid = document.getElementById("productGrid");
+    function renderProducts(filter = "all") {
+      productGrid.innerHTML = "";
+      const filtered = PRODUCTS.filter(p => filter === "all" || p.category === filter);
+      filtered.forEach(p => {
+        const card = document.createElement("div");
+        card.className = "product-card";
+        card.innerHTML = `
+          <div class="product-img-wrap">
+            <span class="product-tag">${p.tag}</span>
+            <span class="product-speed-badge">${p.speed}</span>
+            <img src="${p.img}" alt="${p.code}" loading="lazy" />
+          </div>
+          <div class="product-body">
+            <div class="product-code">${p.code}</div>
+            <h3 class="product-name">${p.name}</h3>
+            <p class="product-desc">${p.summary}</p>
+            <div class="product-chips">
+              ${p.chips.map(c => `<span class="chip">${c}</span>`).join("")}
+            </div>
+            <div class="product-actions">
+              <button class="btn btn-secondary btn-sm" onclick="openProductModal('${p.id}', 'spec')">사양 상세</button>
+              <button class="btn btn-primary btn-sm" onclick="openProductModal('${p.id}', 'diagram')">⚡ 결선도 보기</button>
+            </div>
+          </div>
+        `;
+        productGrid.appendChild(card);
+      });
+    }
+
+    document.querySelectorAll(".cat-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".cat-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderProducts(btn.dataset.filter);
+      });
+    });
+
+    const modal = document.getElementById("unifiedModal");
+    const modalCode = document.getElementById("modalCode");
+    const modalName = document.getElementById("modalName");
+    const modalDesc = document.getElementById("modalDesc");
+    const modalImg = document.getElementById("modalImg");
+    const modalTable = document.getElementById("modalTable");
+    const modalDiagramImg = document.getElementById("modalDiagramImg");
+    const modalDiagramDownload = document.getElementById("modalDiagramDownload");
+    const modalQuoteBtn = document.getElementById("modalQuoteBtn");
+
+    const tabBtnSpec = document.getElementById("tabBtnSpec");
+    const tabBtnDiagram = document.getElementById("tabBtnDiagram");
+    const tabSpec = document.getElementById("tabSpec");
+    const tabDiagram = document.getElementById("tabDiagram");
+
+    function switchModalTab(tabName) {
+      if (tabName === "diagram") {
+        tabBtnDiagram.classList.add("active");
+        tabBtnSpec.classList.remove("active");
+        tabDiagram.classList.add("active");
+        tabSpec.classList.remove("active");
+      } else {
+        tabBtnSpec.classList.add("active");
+        tabBtnDiagram.classList.remove("active");
+        tabSpec.classList.add("active");
+        tabDiagram.classList.remove("active");
+      }
+    }
+
+    tabBtnSpec.addEventListener("click", () => switchModalTab("spec"));
+    tabBtnDiagram.addEventListener("click", () => switchModalTab("diagram"));
+
+    function openProductModal(productId, defaultTab = "spec") {
+      const p = PRODUCTS.find(x => x.id === productId);
+      if (!p) return;
+
+      modalCode.textContent = p.code;
+      modalName.textContent = p.name;
+      modalDesc.textContent = p.summary;
+      modalImg.src = p.img;
+      modalImg.alt = p.code;
+
+      modalTable.innerHTML = Object.entries(p.specs).map(([k, v]) => `
+        <tr>
+          <th>${k}</th>
+          <td>${v}</td>
+        </tr>
+      `).join("");
+
+      modalDiagramImg.src = p.diagram;
+      modalDiagramDownload.href = p.diagram;
+      modalDiagramDownload.setAttribute("download", `${p.code}_Wire_Diagram.jpg`);
+
+      modalQuoteBtn.onclick = () => {
+        closeModal();
+        const select = document.getElementById("model");
+        if (select) {
+          for (let opt of select.options) {
+            if (opt.value.includes(p.id)) {
+              select.value = opt.value;
+              break;
+            }
+          }
+        }
+      };
+
+      switchModalTab(defaultTab);
+      modal.classList.add("open");
+    }
+
+    function closeModal() {
+      modal.classList.remove("open");
+    }
+
+    document.getElementById("modalClose").addEventListener("click", closeModal);
+    document.getElementById("modalCloseBtn").addEventListener("click", closeModal);
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    const quoteForm = document.getElementById("quoteForm");
+    const formFeedback = document.getElementById("formFeedback");
+
+    try {
+      const saved = localStorage.getItem("hrc_last_quote");
+      if (saved) {
+        const d = JSON.parse(saved);
+        if (d.company) document.getElementById("company").value = d.company;
+        if (d.phone) document.getElementById("phone").value = d.phone;
+        if (d.equipment) document.getElementById("equipment").value = d.equipment;
+        if (d.model) document.getElementById("model").value = d.model;
+        if (d.details) document.getElementById("details").value = d.details;
+      }
+    } catch(e) {}
+
+    quoteForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const data = {
+        company: document.getElementById("company").value,
+        phone: document.getElementById("phone").value,
+        equipment: document.getElementById("equipment").value,
+        model: document.getElementById("model").value,
+        details: document.getElementById("details").value,
+        submittedAt: new Date().toISOString()
+      };
+      try {
+        localStorage.setItem("hrc_last_quote", JSON.stringify(data));
+      } catch(err) {}
+      formFeedback.classList.add("show");
+      formFeedback.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+
+    renderProducts("all");
+  </script>
+</body>
+</html>
