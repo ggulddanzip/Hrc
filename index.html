@@ -33,45 +33,46 @@
   </script>
   <style>
     :root {
-      --bg: #f8fafc;
+      --bg: #f4f7fb;
       --surface: #ffffff;
-      --surface-alt: #f1f5f9;
-      --navy-dark: #070d18;
-      --navy: #0f172a;
-      --navy-card: #1e293b;
+      --surface-alt: #e8eff8;
+      --navy-dark: #132a4f;
+      --navy: #1d4178;
+      --navy-card: #28559a;
       --text: #0f172a;
-      --text-muted: #64748b;
-      --border: #e2e8f0;
-      --accent: #f59e0b;
-      --accent-dark: #d97706;
-      --accent-soft: rgba(245, 158, 11, 0.12);
-      --orange: #ea580c;
+      --text-muted: #475569;
+      --border: #d5e1f0;
+      --accent: #3b82f6;
+      --accent-dark: #2563eb;
+      --accent-soft: rgba(40, 85, 154, 0.12);
+      --orange: #28559a;
       --danger: #ef4444;
       --ok: #10b981;
-      --blue: #2563eb;
-      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.05);
-      --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08), 0 8px 10px -6px rgba(15, 23, 42, 0.04);
-      --shadow-lg: 0 20px 35px -10px rgba(15, 23, 42, 0.12);
+      --blue: #28559a;
+      --shadow-sm: 0 2px 8px rgba(19, 42, 79, 0.06);
+      --shadow-md: 0 10px 25px -5px rgba(19, 42, 79, 0.1), 0 8px 10px -6px rgba(19, 42, 79, 0.05);
+      --shadow-lg: 0 20px 35px -10px rgba(19, 42, 79, 0.15);
       --radius: 16px;
     }
 
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #070d18;
-        --surface: #0f172a;
-        --surface-alt: #1e293b;
-        --navy-dark: #030712;
-        --navy: #090e1a;
-        --navy-card: #131d31;
+        --bg: #081326;
+        --surface: #0f203c;
+        --surface-alt: #182f54;
+        --navy-dark: #050d1a;
+        --navy: #0c1a33;
+        --navy-card: #1b3a6b;
         --text: #f8fafc;
         --text-muted: #94a3b8;
-        --border: #1e293b;
-        --accent: #fbbf24;
-        --accent-dark: #f59e0b;
-        --accent-soft: rgba(251, 191, 36, 0.14);
-        --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
-        --shadow-md: 0 12px 28px rgba(0, 0, 0, 0.45);
-        --shadow-lg: 0 24px 45px rgba(0, 0, 0, 0.6);
+        --border: #1e3a66;
+        --accent: #60a5fa;
+        --accent-dark: #3b82f6;
+        --accent-soft: rgba(96, 165, 250, 0.15);
+        --orange: #60a5fa;
+        --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.35);
+        --shadow-md: 0 12px 28px rgba(0, 0, 0, 0.5);
+        --shadow-lg: 0 24px 45px rgba(0, 0, 0, 0.65);
       }
     }
 
@@ -145,9 +146,9 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(15, 23, 42, 0.94);
+      background: rgba(29, 65, 120, 0.96);
       backdrop-filter: blur(12px);
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
       color: #fff;
     }
 
@@ -249,14 +250,14 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background: linear-gradient(135deg, #f59e0b, #ea580c);
-      color: #000;
+      background: #ffffff;
+      color: #1d4178;
       padding: 8px 14px;
       border-radius: 8px;
       text-decoration: none;
       font-size: 13px;
-      font-weight: 700;
-      box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
+      font-weight: 800;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
       transition: transform 0.15s;
       white-space: nowrap;
     }
@@ -284,13 +285,13 @@
     }
 
     .btn-primary {
-      background: linear-gradient(135deg, #f59e0b, #ea580c);
-      color: #000;
-      box-shadow: 0 6px 18px rgba(245, 158, 11, 0.35);
+      background: linear-gradient(135deg, #28559a, #1d4178);
+      color: #ffffff;
+      box-shadow: 0 6px 18px rgba(40, 85, 154, 0.35);
     }
     .btn-primary:hover {
       transform: translateY(-2px);
-      box-shadow: 0 10px 24px rgba(245, 158, 11, 0.45);
+      box-shadow: 0 10px 24px rgba(40, 85, 154, 0.45);
     }
 
     .btn-secondary {
@@ -312,7 +313,7 @@
 
     /* Hero */
     .hero {
-      background: linear-gradient(180deg, #0f172a 0%, #1e293b 100%);
+      background: linear-gradient(160deg, #163361 0%, #28559a 60%, #1d4178 100%);
       color: #fff;
       padding: 48px 0 64px;
       position: relative;
@@ -323,7 +324,7 @@
       content: "";
       position: absolute;
       inset: 0;
-      background: radial-gradient(circle at 75% 30%, rgba(245, 158, 11, 0.12) 0%, transparent 60%);
+      background: radial-gradient(circle at 75% 30%, rgba(147, 197, 253, 0.18) 0%, transparent 60%);
       pointer-events: none;
     }
 
@@ -346,9 +347,9 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: rgba(245, 158, 11, 0.15);
-      border: 1px solid rgba(245, 158, 11, 0.35);
-      color: #fbbf24;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #ffffff;
       font-size: 12px;
       font-weight: 700;
       padding: 6px 14px;
@@ -366,7 +367,7 @@
     }
 
     .hero h1 span {
-      background: linear-gradient(135deg, #fbbf24, #f97316);
+      background: linear-gradient(135deg, #ffffff, #bfdbfe);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
     }
@@ -410,7 +411,7 @@
       font-family: "JetBrains Mono", sans-serif;
       font-size: 20px;
       font-weight: 800;
-      color: var(--accent);
+      color: #93c5fd;
       line-height: 1.1;
       margin-bottom: 4px;
     }
@@ -582,8 +583,8 @@
       position: absolute;
       top: 14px;
       left: 14px;
-      background: var(--navy-dark);
-      color: #fbbf24;
+      background: var(--navy-card);
+      color: #ffffff;
       font-size: 11px;
       font-weight: 700;
       padding: 4px 10px;
@@ -595,9 +596,9 @@
       position: absolute;
       top: 14px;
       right: 14px;
-      background: rgba(234, 88, 12, 0.12);
-      color: var(--orange);
-      border: 1px solid rgba(234, 88, 12, 0.3);
+      background: rgba(40, 85, 154, 0.1);
+      color: var(--navy-card);
+      border: 1px solid rgba(40, 85, 154, 0.28);
       font-size: 11px;
       font-weight: 700;
       padding: 4px 10px;
@@ -1257,9 +1258,9 @@
   <header>
     <div class="container nav-inner">
       <a href="#top" class="brand">
-        <img src="images/hrc_split_logo_orange.png" alt="HRC 로고" class="brand-logo-img" />
+        <img src="images/hrc_split_logo_white.png" alt="HRC 로고" class="brand-logo-img" />
         <div class="brand-text">
-          <span class="brand-sub">INDUSTRIAL RADIO CONTROL</span>
+          <span class="brand-sub" style="color:#bfdbfe;">INDUSTRIAL RADIO CONTROL</span>
         </div>
       </a>
       <nav class="desktop-nav">
@@ -1611,7 +1612,7 @@
             <div class="contact-card-box">
               <div class="contact-item">
                 <div class="contact-item-icon">
-                  <img src="images/hrc_split_logo_orange.png" alt="HRC" style="height:24px; vertical-align:middle;" />
+                  <img src="images/hrc_brand_badge.png" alt="HRC" style="height:26px; vertical-align:middle; border-radius:4px;" />
                 </div>
                 <div class="contact-item-content">
                   <span class="contact-label">브랜드</span>
@@ -1693,7 +1694,7 @@
             <div class="form-feedback" id="formFeedback">
               견적 문의가 정상 접수되었습니다! 아래 링크를 눌러 비서에게 문의 정리를 부탁하실 수 있습니다.
               <br />
-              <a class="prompt-link" href="prompt:HRC 홈페이지에서 작성한 견적 문의 내용을 확인해 줘">비서에게 이 문의 내용 전달하기 →</a>
+              <a class="prompt-link" href="tel:02-2635-6138">📞 대표 상담 전화로 바로 연결하기 (02-2635-6138) →</a>
             </div>
           </form>
         </div>
@@ -1725,12 +1726,12 @@
     <div class="container footer-grid">
       <div>
         <div class="footer-brand">
-          <img src="images/hrc_split_logo_orange.png" alt="HRC" style="height:32px;" />
+          <img src="images/hrc_split_logo_white.png" alt="HRC" style="height:32px;" />
           <span>산업용 무선리모컨</span>
         </div>
         <div class="footer-meta">
           <div><strong>기술 지원 및 A/S 센터:</strong> 서울 구로구 부광로 96-5, 구로에이스캠프 620호</div>
-          <div><strong>대표 상담 전화:</strong> <a href="tel:02-2635-6138" style="color:#fbbf24; text-decoration:none;">02-2635-6138</a> | <strong>팩스:</strong> 02-2676-8246</div>
+          <div><strong>대표 상담 전화:</strong> <a href="tel:02-2635-6138" style="color:#93c5fd; text-decoration:none;">02-2635-6138</a> | <strong>팩스:</strong> 02-2676-8246</div>
           <div><strong>취급 품목:</strong> 산업용 크레인·호이스트 무선리모컨(HRC), 송·수신기 세트, 1년 무상보증, 결선도 지원 및 긴급 복제 A/S</div>
         </div>
       </div>
